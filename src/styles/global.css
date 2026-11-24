@@ -1,1 +1,62 @@
-/* Reset básico e variáveis globais do projeto */
+/* ------- RESET ------- */
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+/* ------- VARIÁVEIS DE IDENTIDADE VISUAL ------- */
+:root {
+    /* Paleta de cores */
+    --color-bg-dark: #150D0A;
+    --color-surface-dark: #261812;
+    --color-cream: #FFF6E7;
+    --color-cream-soft: #F7EBDA;
+    --color-border-cream: #E5D4BD;
+    --color-primary: #A74431;
+    --color-primary-hover: #8C3625;
+    --color-accent: #D98A2B;
+    --color-text-light: #FFF6E7;
+    --color-text-muted-light: #D4C5B6;
+    --color-text-dark: #1F140E;
+    --color-text-muted-dark: #5A463B;
+
+    /* Tipografia */
+    --font-title: "Playfair Display", Georgia, serif;
+    --font-body: "Lora", Georgia, serif;
+
+    /* Tamanhos de fonte */
+    --font-size-h1: 58px;
+    --font-size-h2: 38px;
+    --font-size-h3: 24px;
+    --font-size-body: 16px;
+    --font-size-small: 14px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-light);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* Container centralizado padrão das seções */
+.container {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
