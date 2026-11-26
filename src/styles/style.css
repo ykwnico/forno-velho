@@ -1,1 +1,53 @@
 @import url(./global.css);
+
+/* ------- CABEÇALHO ------- */
+.header {
+    background-color: var(--color-bg-dark);
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255, 246, 231, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.logo-img {
+    height: 44px;
+    width: auto;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+.nav-list li a {
+    color: var(--color-text-light);
+    font-size: var(--font-size-body);
+    transition: color 0.2s ease;
+}
+
+.nav-list li a:hover {
+    color: var(--color-accent);
+}
+
+.btn-header {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    padding: 11px 28px;
+    border-radius: 6px;
+    font-size: var(--font-size-small);
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.btn-header:hover {
+    background-color: var(--color-primary-hover);
+}
