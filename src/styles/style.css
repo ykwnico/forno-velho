@@ -132,3 +132,116 @@
     background-color: rgba(255, 246, 231, 0.12);
     border-color: var(--color-text-light);
 }
+
+/* ------- CABEÇALHO PADRÃO DE SEÇÕES ------- */
+.section-header {
+    text-align: center;
+    margin-bottom: 56px;
+}
+
+.section-header h2 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.section-header p {
+    font-size: 17px;
+    color: var(--color-text-muted-light);
+}
+
+/* ------- NOSSO CARDÁPIO ------- */
+.section-menu {
+    background-color: var(--color-bg-dark);
+    padding: 96px 0;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 36px;
+}
+
+.card-pizza {
+    background-color: var(--color-cream);
+    color: var(--color-text-dark);
+    border-radius: 10px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease;
+}
+
+.card-pizza:hover {
+    transform: translateY(-4px);
+}
+
+.card-pizza-image {
+    position: relative;
+    border-radius: 6px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+}
+
+.card-pizza-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge-destaque {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    font-size: 12px;
+    padding: 5px 12px;
+    border-radius: 4px;
+    letter-spacing: 0.3px;
+}
+
+.card-pizza-body {
+    padding: 20px 6px 6px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-pizza-body h3 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h3);
+    font-weight: 600;
+    color: var(--color-text-dark);
+    margin-bottom: 8px;
+}
+
+.card-pizza-desc {
+    font-size: 15px;
+    color: var(--color-text-muted-dark);
+    line-height: 1.55;
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.card-pizza-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-top: 14px;
+    border-top: 1px solid var(--color-border-cream);
+}
+
+.pizza-portion {
+    font-size: 13px;
+    color: var(--color-text-muted-dark);
+}
+
+.pizza-price {
+    font-family: var(--font-title);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--color-primary);
+}
