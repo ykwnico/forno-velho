@@ -41,7 +41,7 @@ forno-velho/
     │       ├── icon-coracao.svg
     │       ├── icon-forno.svg
     │       ├── icon-relogio.svg
-    │       ├── logo.png
+    │       ├── logo.svg
     │       ├── pizza-burrata.jpg
     │       ├── pizza-calabresa.jpg
     │       ├── pizza-doce.jpg
